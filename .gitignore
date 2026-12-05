@@ -1,0 +1,27 @@
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+
+# Local SQLite database & runtime exports (keep web/data/ allowed for GitHub Pages)
+/data/
+*.db
+*.sqlite
+*.sqlite3
+*.ics
+!/web/data/
+!/web/data/*.ics
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

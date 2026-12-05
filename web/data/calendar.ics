@@ -1,0 +1,553 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS Opportunity Radar//TR//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CS Fırsat Radarı
+BEGIN:VEVENT
+UID:60d2dc5d037987daa239d85d@cs-opportunity-radar
+DTSTAMP:20261205T142650Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:[Son Başvuru] LeetCode Biweekly Contest 197
+DESCRIPTION:Organizatör: LeetCode\nKategori: competition\nKonum: online\n
+ Ödül / Fayda: LeetCode Contest Rating & Rozet\nEtiketler: Algorithms\, P
+ ython\, Interview Prep\, Data Structures\nÖzet: LeetCode Biweekly Contest
+  197 — Başlangıç: 2026-12-05 17:30 TSİ. Teknik mülakat hazırlığ
+ ı ve algoritma sıralama yarışması.\nBaşvuru Linki: https://leetcode.
+ com/contest/biweekly-contest-197
+LOCATION:Online
+URL:https://leetcode.com/contest/biweekly-contest-197
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Son başvuru için son 24 saat!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff714bf9f606a746f4dc5800@cs-opportunity-radar
+DTSTAMP:20261205T142650Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:[Son Başvuru] Codeforces Round 1139 (Div. 2)
+DESCRIPTION:Organizatör: Codeforces\nKategori: competition\nKonum: online\
+ nÖdül / Fayda: Codeforces Rating & Global Sıralama\nEtiketler: Algorith
+ ms\, Data Structures\, C++\, Python\nÖzet: Codeforces Round 1139 (Div. 2)
+  — Başlangıç: 2026-12-05 17:35 TSİ\, Süre: 120 dakika. Rekabetçi p
+ rogramlama ve algoritma yarışması.\nBaşvuru Linki: https://codeforces.
+ com/contests/2294
+LOCATION:Online
+URL:https://codeforces.com/contests/2294
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Son başvuru için son 24 saat!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a642616ce295af071229c0e6@cs-opportunity-radar
+DTSTAMP:20261205T142650Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:[Son Başvuru] Human vs Machine 01
+DESCRIPTION:Organizatör: Little Hot Peppers\nKategori: competition\nKonum:
+  online\nEtiketler: Cybersecurity\, CTF\, Jeopardy\, Security\nÖzet: Open
+ Pandora Arena's first public event. Story-driven jeopardy challenges built
+  from real CTF war stories — crypto\, forensics\, reversing\, web\, pwn 
+ and misc. Teams of up to 6. New players welcome. Teams play at three level
+ s — pure human\, human-led with AI help\, and fully AI-run — each leve
+ l with its own records. No cash prizes this round — each level's winners
+  take their category title\, the record\, and a certificate. T\nBaşvuru L
+ inki: https://ctftime.org/event/3519
+LOCATION:Online
+URL:https://ctftime.org/event/3519
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Son başvuru için son 24 saat!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fe4049e509b8392e3db8e0cd@cs-opportunity-radar
+DTSTAMP:20261205T142650Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:[Son Başvuru] LeetCode Weekly Contest 531
+DESCRIPTION:Organizatör: LeetCode\nKategori: competition\nKonum: online\n
+ Ödül / Fayda: LeetCode Contest Rating & Rozet\nEtiketler: Algorithms\, P
+ ython\, Interview Prep\, Data Structures\nÖzet: LeetCode Weekly Contest 5
+ 31 — Başlangıç: 2026-12-06 05:30 TSİ. Teknik mülakat hazırlığı 
+ ve algoritma sıralama yarışması.\nBaşvuru Linki: https://leetcode.com
+ /contest/weekly-contest-531
+LOCATION:Online
+URL:https://leetcode.com/contest/weekly-contest-531
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Son başvuru için son 24 saat!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eb978b30c33fe0cda22ec62f@cs-opportunity-radar
+DTSTAMP:20261205T142650Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:[Son Başvuru] Deck the Pixels
+DESCRIPTION:Organizatör: Google\nKategori: hackathon\nKonum: online\nÖdü
+ l / Fayda: $25\,000\nEtiketler: Design\, Machine Learning/AI\, Low/No Code
+ \nÖzet: Deck the Pixels — Devpost üzerinde yayınlanan aktif hackathon
+ . Konum: Online. Başvuru Dönemi: Nov 10 - Dec 07\, 2026.\nBaşvuru Linki
+ : https://deckthepixels.devpost.com/
+LOCATION:Online
+URL:https://deckthepixels.devpost.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Son başvuru için son 24 saat!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e328494cf97fe3e6d31bf23a@cs-opportunity-radar
+DTSTAMP:20261205T142650Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:[Son Başvuru] Kotlin Heroes: Episode 15
+DESCRIPTION:Organizatör: Codeforces\nKategori: competition\nKonum: online\
+ nÖdül / Fayda: Codeforces Rating & Global Sıralama\nEtiketler: Algorith
+ ms\, Data Structures\, C++\, Python\nÖzet: Kotlin Heroes: Episode 15 — 
+ Başlangıç: 2026-12-08 17:35 TSİ\, Süre: 150 dakika. Rekabetçi progra
+ mlama ve algoritma yarışması.\nBaşvuru Linki: https://codeforces.com/c
+ ontests/2282
+LOCATION:Online
+URL:https://codeforces.com/contests/2282
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Son başvuru için son 24 saat!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9b15130315daced9bc524f8e@cs-opportunity-radar
+DTSTAMP:20261205T142650Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:[Son Başvuru] ICPC 2026 Online Challenge 2 powered by Huawei
+DESCRIPTION:Organizatör: Codeforces\nKategori: competition\nKonum: online\
+ nÖdül / Fayda: Codeforces Rating & Global Sıralama\nEtiketler: Algorith
+ ms\, Data Structures\, C++\, Python\nÖzet: ICPC 2026 Online Challenge 2 p
+ owered by Huawei — Başlangıç: 2026-12-08 14:00 TSİ\, Süre: 20160 da
+ kika. Rekabetçi programlama ve algoritma yarışması.\nBaşvuru Linki: h
+ ttps://codeforces.com/contests/2291
+LOCATION:Online
+URL:https://codeforces.com/contests/2291
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Son başvuru için son 24 saat!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:86cec2aeb20615e737f93fff@cs-opportunity-radar
+DTSTAMP:20261205T142650Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:[Son Başvuru] Reddit’s Game of the Day Hackathon
+DESCRIPTION:Organizatör: reddit\nKategori: hackathon\nKonum: online\nÖdü
+ l / Fayda: $35\,000\nEtiketler: Beginner Friendly\, Gaming\nÖzet: Reddit
+ ’s Game of the Day Hackathon — Devpost üzerinde yayınlanan aktif hac
+ kathon. Konum: Online. Başvuru Dönemi: Nov 11 - Dec 08\, 2026.\nBaşvuru
+  Linki: https://redditgameofday2026.devpost.com/
+LOCATION:Online
+URL:https://redditgameofday2026.devpost.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Son başvuru için son 24 saat!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:df6756b511ca5530ba2a7511@cs-opportunity-radar
+DTSTAMP:20261205T142650Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:[Son Başvuru] niteCTF 2026
+DESCRIPTION:Organizatör: Cryptonite\nKategori: competition\nKonum: online\
+ nÖdül / Fayda: CTFtime Ağırlık Puanı: 59.0\nEtiketler: Cybersecurity
+ \, CTF\, Jeopardy\, Security\nÖzet: niteCTF\, hosted by Cryptonite\, is d
+ esigned to help students explore new & diverse areas of cybersecurity whil
+ e providing a platform for experienced players to sharpen their skills. Th
+ e CTF features a wide range of challenges spanning multiple domains includ
+ ing Hardware Security\, Cryptography\, Web Exploitation\, Digital Forensic
+ s\, Binary Exploitation\, Reverse Engineering\, and more! Join the officia
+ l discord for updates\nBaşvuru Linki: https://ctftime.org/event/3367
+LOCATION:Online
+URL:https://ctftime.org/event/3367
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Son başvuru için son 24 saat!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e8f6939c593ac589e90c08af@cs-opportunity-radar
+DTSTAMP:20261205T142650Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:[Son Başvuru] Relate by Neo4j Hackathon
+DESCRIPTION:Organizatör: Neo4j\nKategori: hackathon\nKonum: online\nÖdül
+  / Fayda: $0\nEtiketler: Databases\, Machine Learning/AI\, Productivity\n
+ Özet: Relate by Neo4j Hackathon — Devpost üzerinde yayınlanan aktif h
+ ackathon. Konum: Online. Başvuru Dönemi: Nov 11 - Dec 11\, 2026.\nBaşvu
+ ru Linki: https://relate.devpost.com/
+LOCATION:Online
+URL:https://relate.devpost.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Son başvuru için son 24 saat!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9eb1e749f7c15b9f553414be@cs-opportunity-radar
+DTSTAMP:20261205T142650Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:[Son Başvuru] OTERIA Cyber Cup #4
+DESCRIPTION:Organizatör: OteriHack\nKategori: competition\nKonum: onsite (
+ France\, Gennevilliers)\nEtiketler: Cybersecurity\, CTF\, Jeopardy\, Secur
+ ity\nÖzet: # OTERIA Cyber ​​Cup #4 Rejoignez-nous le 12 décembre 202
+ 6 pour la quatrième édition de l'OTERIA Cyber ​​Cup\, une compétiti
+ on de type « Capture The Flag » (CTF) destinée aux étudiants\, organis
+ ée par l'OTERIA Cyber ​​School à Gennevilliers\, en France. Détails
+  de l'événement - Date : 12 décembre 2026 - Lieu : OTERIA Cyber ​​S
+ chool\, 1 Rue du 19 Mars 1962\, 92230 Gennevilliers\, France - Format : CT
+ F de type « Jeopardy » (\nBaşvuru Linki: https://ctftime.org/event/3505
+LOCATION:France\, Gennevilliers
+URL:https://ctftime.org/event/3505
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Son başvuru için son 24 saat!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f3b69961698ad58f07e42242@cs-opportunity-radar
+DTSTAMP:20261205T142650Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:[Son Başvuru] Leo's 20th Birthday Bash
+DESCRIPTION:Organizatör: SanguineChameleon\nKategori: competition\nKonum: 
+ online\nEtiketler: Cybersecurity\, CTF\, Hack quest\, Security\nÖzet: Hey
+ ! You there! Do you like programming? Do you like puzzles? Do you like... 
+ money? Leo's 20th Birthday Bash is a 24-hour online team contest that's co
+ mpetitive-programming-ish\, CTF-ish\, math-olympiad-ish\, and puzzle-hunt-
+ ish\, all wrapped into one. The contest runs on DMOJ\, an online judge for
+  competitive programming\, and each team shares one DMOJ account to submit
+  from. Teams can have 1 to 10 members (6 to 8 recomme\nBaşvuru Linki: htt
+ ps://ctftime.org/event/3498
+LOCATION:Online
+URL:https://ctftime.org/event/3498
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Son başvuru için son 24 saat!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c0bac8fc0deb756ccc784b1e@cs-opportunity-radar
+DTSTAMP:20261205T142650Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:[Son Başvuru] Educational Codeforces Round 197 (Rated for Div. 2)
+DESCRIPTION:Organizatör: Codeforces\nKategori: competition\nKonum: online\
+ nÖdül / Fayda: Codeforces Rating & Global Sıralama\nEtiketler: Algorith
+ ms\, Data Structures\, C++\, Python\nÖzet: Educational Codeforces Round 1
+ 97 (Rated for Div. 2) — Başlangıç: 2026-12-14 17:35 TSİ\, Süre: 120
+  dakika. Rekabetçi programlama ve algoritma yarışması.\nBaşvuru Linki
+ : https://codeforces.com/contests/2293
+LOCATION:Online
+URL:https://codeforces.com/contests/2293
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Son başvuru için son 24 saat!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3882af16336ec30699dca287@cs-opportunity-radar
+DTSTAMP:20261205T142650Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:[Son Başvuru] Think Tech
+DESCRIPTION:Organizatör: Coderspace\nKategori: hackathon\nKonum: online\nE
+ tiketler: Software\, CS\, Coderspace\nÖzet: Yazılım ve Teknoloji Sektö
+ rü Genç Yeteneklerle Buluşuyor!\nBaşvuru Linki: https://coderspace.io/
+ etkinlikler/meet-up
+LOCATION:Online
+URL:https://coderspace.io/etkinlikler/meet-up
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Son başvuru için son 24 saat!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1cf9ceb17d792eed6ad6fd8c@cs-opportunity-radar
+DTSTAMP:20261205T142650Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:[Son Başvuru] QNX Global Hackathon
+DESCRIPTION:Organizatör: QNX\nKategori: hackathon\nKonum: online\nÖdül /
+  Fayda: $50\,000\nEtiketler: IoT\, Machine Learning/AI\, Open Ended\nÖzet
+ : QNX Global Hackathon — Devpost üzerinde yayınlanan aktif hackathon. 
+ Konum: Online. Başvuru Dönemi: Nov 02 - Dec 15\, 2026.\nBaşvuru Linki: 
+ https://qnx.devpost.com/
+LOCATION:Online
+URL:https://qnx.devpost.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Son başvuru için son 24 saat!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ea18210d04bd534ab1f5211d@cs-opportunity-radar
+DTSTAMP:20261205T142650Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:[Son Başvuru] BSides Algiers 2026
+DESCRIPTION:Organizatör: sarrus\nKategori: competition\nKonum: online\nÖd
+ ül / Fayda: CTFtime Ağırlık Puanı: 22.9\nEtiketler: Cybersecurity\, C
+ TF\, Jeopardy\, Security\nÖzet: BSides Algiers 2026 CTF\, a jeopardy-styl
+ e CTF featuring intermediate to extreme challenges on reverse-engineering\
+ , binary exploitation\, cryptography\, web security and more. Organized by
+  Shellmates Club. Infra sponsored by https://goo.gle/ctfsponsorship Note: 
+ The CTF will be both onsite and online\, but only Algerian teams can play 
+ onsite.\nBaşvuru Linki: https://ctftime.org/event/3475
+LOCATION:Online
+URL:https://ctftime.org/event/3475
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Son başvuru için son 24 saat!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c6f640c8292af0104d8ca8bd@cs-opportunity-radar
+DTSTAMP:20261205T142650Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[Son Başvuru] Root the Night: OffSec Dubai Chapter CTF 2026
+DESCRIPTION:Organizatör: OffSec UAE Chapter\nKategori: competition\nKonum:
+  onsite (UAE\, Dubai)\nEtiketler: Cybersecurity\, CTF\, Jeopardy\, Securit
+ y\nÖzet: Root the Night is a two-hour\, on-site team CTF hosted by the Of
+ fSec UAE Chapter as part of our community night in Dubai. It is open to al
+ l skill levels\, whether you're working toward your first OffSec certifica
+ tion or already have a few. Format Teams of up to 3 members get five boot2
+ root machines ranging from Easy to Hard\, all going live at 6:00 PM GST. E
+ ach machine has a user flag (initial access) and a root flag (f\nBaşvuru 
+ Linki: https://ctftime.org/event/3523
+LOCATION:UAE\, Dubai
+URL:https://ctftime.org/event/3523
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Son başvuru için son 24 saat!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4d083abf23e394e876fa7a05@cs-opportunity-radar
+DTSTAMP:20261205T142650Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:[Son Başvuru] Cyber Ninja CTF 2026 - BLACKOUT
+DESCRIPTION:Organizatör: OteriHack\nKategori: competition\nKonum: online\n
+ Etiketler: Cybersecurity\, CTF\, Jeopardy\, Security\nÖzet: RÉSERVÉ UNI
+ QUEMENT AUX LYCÉENS # Cyber Ninja CTF 2026 – BLACKOUT Gardez Paris allu
+ mé ! Le Cyber Ninja CTF revient pour sa 3e édition avec BLACKOUT\, une c
+ ompétition nationale de cybersécurité organisée par OTERIA Cyber Schoo
+ l et destinée aux lycéens de toute la France. Cette année\, un mystéri
+ eux hacker surnommé « Lights-Out » menace les infrastructures critiques
+  de Paris : métro\, électricité\, réseaux de communication\nBaşvuru L
+ inki: https://ctftime.org/event/3490
+LOCATION:Online
+URL:https://ctftime.org/event/3490
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Son başvuru için son 24 saat!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6d808b62f5d1c1f89ad879fb@cs-opportunity-radar
+DTSTAMP:20261205T142650Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:[Son Başvuru] Securinets CTF Finals 2026
+DESCRIPTION:Organizatör: Securinets\nKategori: competition\nKonum: onsite 
+ (INSAT University\, Tunis\, Tunisia)\nEtiketler: Cybersecurity\, CTF\, Jeo
+ pardy\, Security\nÖzet: Securinets CTF Finals 2026 is the on-site final o
+ f Securinets CTF\, organized by Securinets INSAT\, Tunisia's first cyberse
+ curity association (founded in 2003). It takes place at INSAT\, Tunis\, on
+  December 19–20\, 2026. 20 teams of 4 players qualified from Securinets 
+ CTF Quals 2026: the top 10 of the MENA bracket and the top 10 of the inter
+ national bracket. The quals\, held online on October 17–18\, 2026\, gath
+ ered 2\,715 pl\nBaşvuru Linki: https://ctftime.org/event/3520
+LOCATION:INSAT University\, Tunis\, Tunisia
+URL:https://ctftime.org/event/3520
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Son başvuru için son 24 saat!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:135003e42017ca5bdc2f2456@cs-opportunity-radar
+DTSTAMP:20261205T142650Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:[Son Başvuru] Yenilikçi Fikirler Kampı
+DESCRIPTION:Organizatör: Coderspace\nKategori: hackathon\nKonum: online\nE
+ tiketler: Software\, CS\, Coderspace\nÖzet: Enerjini Keşfet Geleceğini 
+ Şekillendir!\nBaşvuru Linki: https://coderspace.io/etkinlikler/hackathon
+LOCATION:Online
+URL:https://coderspace.io/etkinlikler/hackathon
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Son başvuru için son 24 saat!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dc4a7a9f846002bb2ba191eb@cs-opportunity-radar
+DTSTAMP:20261205T142650Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:[Son Başvuru] Arbiter Hacks V1
+DESCRIPTION:Organizatör: Arbiter\nKategori: hackathon\nKonum: online\nÖd
+ ül / Fayda: $7\,800\nEtiketler: Beginner Friendly\, Machine Learning/AI\,
+  Open Ended\nÖzet: Arbiter Hacks V1 — Devpost üzerinde yayınlanan akt
+ if hackathon. Konum: Online. Başvuru Dönemi: Oct 20 - Dec 21\, 2026.\nBa
+ şvuru Linki: https://arbiter-hacks-v1.devpost.com/
+LOCATION:Online
+URL:https://arbiter-hacks-v1.devpost.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Son başvuru için son 24 saat!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e9a14855afdb73a083eab032@cs-opportunity-radar
+DTSTAMP:20261205T142650Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:[Son Başvuru] Codegeist 2026: Build with context. Ship with confid
+ ence.
+DESCRIPTION:Organizatör: Atlassian\nKategori: hackathon\nKonum: online\nÖ
+ dül / Fayda: $120\,000\nEtiketler: Machine Learning/AI\, Enterprise\, Pro
+ ductivity\nÖzet: Codegeist 2026: Build with context. Ship with confidence
+ . — Devpost üzerinde yayınlanan aktif hackathon. Konum: Online. Başvu
+ ru Dönemi: Oct 27 - Dec 22\, 2026.\nBaşvuru Linki: https://codegeist2026
+ .devpost.com/
+LOCATION:Online
+URL:https://codegeist2026.devpost.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Son başvuru için son 24 saat!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d38bd7b50a7f4c5b7ffec46d@cs-opportunity-radar
+DTSTAMP:20261205T142650Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:[Son Başvuru] Siber Güvenlik Okulu
+DESCRIPTION:Organizatör: Coderspace\nKategori: bootcamp_training\nKonum: o
+ nline\nEtiketler: Python\, AI\, SQL\nÖzet: Siber Güvenlik Okulu seni bek
+ ler!\nBaşvuru Linki: https://coderspace.io/egitimler/teknoloji-okulu
+LOCATION:Online
+URL:https://coderspace.io/egitimler/teknoloji-okulu
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Son başvuru için son 24 saat!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4b113a63db84695fad5917ea@cs-opportunity-radar
+DTSTAMP:20261205T142650Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:[Son Başvuru] Open Agentic Web Challenge
+DESCRIPTION:Organizatör: Cognizant\nKategori: hackathon\nKonum: online\nÖ
+ dül / Fayda: $10\,000\nEtiketler: Machine Learning/AI\, Web\, Social Good
+ \nÖzet: Open Agentic Web Challenge — Devpost üzerinde yayınlanan akti
+ f hackathon. Konum: Online. Başvuru Dönemi: Nov 11\, 2026 - Jan 11\, 202
+ 7.\nBaşvuru Linki: https://cognizant-agenticweb.devpost.com/
+LOCATION:Online
+URL:https://cognizant-agenticweb.devpost.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Son başvuru için son 24 saat!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:074a65c6a22444e787868198@cs-opportunity-radar
+DTSTAMP:20261205T142650Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:[Son Başvuru] Cloud9 x JetBrains: Sky's The Limit Hackathon 2026
+DESCRIPTION:Organizatör: Cloud9\nKategori: hackathon\nKonum: online\nÖdü
+ l / Fayda: $25\,000\nEtiketler: Databases\, Gaming\, Machine Learning/AI\n
+ Özet: Cloud9 x JetBrains: Sky's The Limit Hackathon 2026 — Devpost üze
+ rinde yayınlanan aktif hackathon. Konum: Online. Başvuru Dönemi: Nov 17
+ \, 2026 - Jan 12\, 2027.\nBaşvuru Linki: https://cloud9.devpost.com/
+LOCATION:Online
+URL:https://cloud9.devpost.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Son başvuru için son 24 saat!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9af10713428cb3416a0f8788@cs-opportunity-radar
+DTSTAMP:20261205T142650Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:[Son Başvuru] Twilio Voice AI Hackathon
+DESCRIPTION:Organizatör: Twilio\nKategori: hackathon\nKonum: online\nÖdü
+ l / Fayda: $30\,000\nEtiketler: Machine Learning/AI\, Communication\, Voic
+ e skills\nÖzet: Twilio Voice AI Hackathon — Devpost üzerinde yayınlan
+ an aktif hackathon. Konum: Online. Başvuru Dönemi: Dec 01\, 2026 - Jan 2
+ 5\, 2027.\nBaşvuru Linki: https://twilio.devpost.com/
+LOCATION:Online
+URL:https://twilio.devpost.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Son başvuru için son 24 saat!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7a46406604a73fb880bde338@cs-opportunity-radar
+DTSTAMP:20261205T142650Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:[Son Başvuru] Vodafone Business & İTÜ Siber Güvenlik Akademisi
+DESCRIPTION:Organizatör: Coderspace\nKategori: hackathon\nKonum: online\nE
+ tiketler: Software\, CS\, Coderspace\nÖzet: Siber güvenlik yetkinlikleri
+ nizi geliştirin.\nBaşvuru Linki: https://coderspace.io/etkinlikler/bootc
+ amp
+LOCATION:Online
+URL:https://coderspace.io/etkinlikler/bootcamp
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Son başvuru için son 24 saat!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

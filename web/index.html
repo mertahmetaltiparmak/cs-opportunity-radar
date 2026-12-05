@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CS Fırsat Radarı — Hackathon, Yarışma &amp; Eğitim Takibi</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <!-- Sol Yan Menü -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v3m0 12v3M3 12h3m12 0h3"/><circle cx="12" cy="12" r="2.5"/></svg>
+        </div>
+        <div>
+          <div class="brand-title">Fırsat Radarı</div>
+          <div class="brand-sub" id="todayLabel">Europe/Istanbul</div>
+        </div>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-title">Görünüm</div>
+        <div class="nav-list" id="trackingNav">
+          <button class="nav-item active" data-tracking="all" type="button">
+            <span class="nav-label">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+              Tüm Fırsatlar
+            </span>
+            <span class="nav-count" id="countAll">0</span>
+          </button>
+          <button class="nav-item" data-tracking="urgent" type="button">
+            <span class="nav-label">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              Acil (≤ 7 Gün)
+            </span>
+            <span class="nav-count" id="countUrgent">0</span>
+          </button>
+          <button class="nav-item" data-tracking="saved" type="button">
+            <span class="nav-label">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+              Kaydettiklerim
+            </span>
+            <span class="nav-count" id="countSaved">0</span>
+          </button>
+          <button class="nav-item" data-tracking="applied" type="button">
+            <span class="nav-label">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              Başvurduklarım
+            </span>
+            <span class="nav-count" id="countApplied">0</span>
+          </button>
+          <button class="nav-item" data-tracking="hidden" type="button">
+            <span class="nav-label">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg>
+              Gizlenenler
+            </span>
+            <span class="nav-count" id="countHidden">0</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-title">Kategori</div>
+        <div class="nav-list" id="categoryNav">
+          <button class="nav-item active" data-category="all" type="button"><span>Tümü</span></button>
+          <button class="nav-item" data-category="hackathon" type="button"><span>Hackathon</span></button>
+          <button class="nav-item" data-category="competition" type="button"><span>Yarışma &amp; CTF</span></button>
+          <button class="nav-item" data-category="bootcamp_training" type="button"><span>Bootcamp &amp; Eğitim</span></button>
+          <button class="nav-item" data-category="fellowship_workshop" type="button"><span>Açık Kaynak &amp; Atölye</span></button>
+          <button class="nav-item" data-category="internship_program" type="button"><span>Staj &amp; Mentorluk</span></button>
+        </div>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-title">Konum</div>
+        <select id="locationSelect" class="sidebar-select" aria-label="Konum filtresi">
+          <option value="all">Tüm Konumlar</option>
+          <option value="online">Online</option>
+          <option value="onsite">Yüz Yüze</option>
+          <option value="hybrid">Hibrit</option>
+        </select>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-title">Etiketler</div>
+        <div class="tag-chips" id="tagChips"></div>
+      </div>
+
+      <div class="sidebar-footer">
+        <button id="btnApiGuide" class="btn btn-ghost full-width" type="button">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
+          API &amp; Güvenlik Rehberi
+        </button>
+        <a id="linkDownloadAllIcs" class="btn btn-outline full-width" href="./api/calendar.ics" download="cs-firsat-radari.ics">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          Takvimi İndir (.ics)
+        </a>
+      </div>
+    </aside>
+
+    <!-- Ana İçerik -->
+    <div class="main-column">
+      <header class="toolbar">
+        <div class="search-wrap">
+          <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Fırsat, kurum, teknoloji veya not ara..."
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="toolbar-actions">
+          <div class="segmented" role="group" aria-label="Görünüm">
+            <button class="seg-btn active" data-view="cards" type="button">Kart</button>
+            <button class="seg-btn" data-view="table" type="button">Tablo</button>
+          </div>
+          <button id="btnVerifyLinks" class="btn btn-outline" type="button" title="Kayıtlı URL'lerin 404 verip vermediğini canlı kontrol et">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+            Linkleri Doğrula
+          </button>
+          <button id="btnLiveScan" class="btn btn-primary" type="button">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+            Canlı Tarama
+          </button>
+          <button id="btnThemeToggle" class="btn btn-outline icon-only" type="button" aria-label="Tema değiştir" title="Tema değiştir"></button>
+        </div>
+      </header>
+
+      <!-- Minimalist Özet & Kategori Dağılım Çubuğu -->
+      <section class="overview-card">
+        <div class="metrics-strip">
+          <div class="metric-item">
+            <span class="metric-label">Aktif Fırsat</span>
+            <strong class="metric-value" id="statActive">-</strong>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label"><span class="dot dot-ok"></span>HTTP Doğrulanan</span>
+            <strong class="metric-value" id="statVerified">-</strong>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label"><span class="dot dot-info"></span>Kaydedilen</span>
+            <strong class="metric-value" id="statSaved">-</strong>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label"><span class="dot dot-warn"></span>Başvurulan</span>
+            <strong class="metric-value" id="statApplied">-</strong>
+          </div>
+        </div>
+        <div class="category-bar-wrap">
+          <div class="category-bar" id="categoryBar"></div>
+          <div class="category-legend" id="categoryLegend"></div>
+        </div>
+      </section>
+
+      <section class="status-banner" id="statusBanner" hidden></section>
+
+      <main class="content-area">
+        <div id="cardsGrid" class="cards-grid"></div>
+
+        <div id="tableWrap" class="table-wrap" hidden>
+          <table class="opp-table">
+            <thead>
+              <tr>
+                <th>Fırsat &amp; Kurum</th>
+                <th>Kategori</th>
+                <th>Son Başvuru</th>
+                <th>Konum</th>
+                <th>Durum</th>
+                <th style="text-align:right;">İşlem</th>
+              </tr>
+            </thead>
+            <tbody id="tableBody"></tbody>
+          </table>
+        </div>
+
+        <div id="emptyState" class="empty-state" hidden>
+          Seçilen filtrelere uygun fırsat bulunamadı. Soldan filtreleri sıfırlayabilir veya üstten <strong>Canlı Tarama</strong> çalıştırabilirsiniz.
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Sağdan Açılan Detay Çekmecesi -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="drawer" id="detailDrawer" aria-hidden="true">
+    <div class="drawer-header">
+      <div id="drawerBadges" class="drawer-badges"></div>
+      <button id="btnCloseDrawer" class="btn btn-ghost icon-only" type="button" aria-label="Kapat">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+  </aside>
+
+  <!-- API & Güvenlik Rehberi Modalı -->
+  <div class="modal-backdrop" id="apiModalBackdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="apiModalTitle">
+      <div class="modal-header">
+        <div>
+          <h2 id="apiModalTitle">API Anahtarları &amp; Public GitHub Güvenliği</h2>
+          <p class="modal-sub">Anahtarlar yalnızca yerel <code>.env</code> dosyasında veya GitHub Secrets kasasında tutulur; tarayıcıya veya repo geçmişine sızdırılmaz.</p>
+        </div>
+        <button id="btnCloseApiModal" class="btn btn-ghost icon-only" type="button" aria-label="Kapat">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <h3>1. Canlı Entegrasyon Durumu</h3>
+        <div id="modalIntegrationGrid" class="integration-grid"></div>
+
+        <h3>2. Ücretsiz API Anahtarları Nereden Alınır?</h3>
+        <ul class="guide-list">
+          <li><strong>Gemini API (<code>GEMINI_API_KEY</code>):</strong> <a href="https://aistudio.google.com/api-keys" target="_blank" rel="noopener">Google AI Studio</a> → <em>Create API Key</em> (hem AI Studio <code>AIza...</code> hem Vertex Express <code>AQ....</code> anahtarları desteklenir).</li>
+          <li><strong>Tavily Search (<code>TAVILY_API_KEY</code>):</strong> <a href="https://app.tavily.com" target="_blank" rel="noopener">app.tavily.com</a> → Aylık 1.000 ücretsiz web araması.</li>
+          <li><strong>Jina Reader (<code>JINA_API_KEY</code>):</strong> <a href="https://jina.ai/reader/" target="_blank" rel="noopener">jina.ai/reader</a> → JS/SPA sayfalarını daha hızlı Markdown'a çevirir.</li>
+          <li><strong>Kaggle API (<code>KAGGLE_USERNAME</code>, <code>KAGGLE_KEY</code>):</strong> <a href="https://www.kaggle.com/settings" target="_blank" rel="noopener">Kaggle Settings</a> → <em>API → Create New Token</em>.</li>
+          <li><strong>Supabase (<code>SUPABASE_URL</code>, <code>SUPABASE_SERVICE_KEY</code>):</strong> <a href="https://supabase.com/dashboard" target="_blank" rel="noopener">Supabase</a> → <em>Project Settings → API</em>.</li>
+          <li><strong>Telegram Bot (<code>TELEGRAM_BOT_TOKEN</code>, <code>TELEGRAM_CHAT_ID</code>):</strong> Telegram <code>@BotFather</code> + <code>@userinfobot</code>.</li>
+        </ul>
+
+        <h3>3. Public GitHub Reposunda Gizleme Kalkanı</h3>
+        <ol class="guide-list">
+          <li><strong><code>.env</code> + <code>.gitignore</code>:</strong> Tüm gerçek anahtarlar yalnızca <code>.env</code> dosyasında durur ve <code>.gitignore</code> tarafından engellenir.</li>
+          <li><strong>Otomatik Sızıntı Tarayıcı (<code>scripts/check_secrets.py</code>):</strong> Push öncesi ve her GitHub Actions CI çalışmasında repo dosyalarını tarayıp sızıntı yakalarsa işlemi durdurur.</li>
+          <li><strong>GitHub Actions Secrets:</strong> Depo ayarlarından <em>Settings → Secrets and variables → Actions</em> altına eklenir; kod içine yazılmaz.</li>
+          <li><strong>Yerel Pre-commit Kancası:</strong> <code>git config core.hooksPath .githooks</code> çalıştırılarak yanlışlıkla anahtar commit edilmesi yerelde de engellenir.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

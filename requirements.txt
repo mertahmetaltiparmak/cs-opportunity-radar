@@ -1,0 +1,5 @@
+# CS Opportunity Radar çekirdeği yalnızca Python 3.11+ standart kütüphanesini kullanır.
+# Ekstra pip paketi kurulumu gerekmez.
+#
+# İsteğe bağlı olarak Windows'ta IANA zaman dilimi verisi için:
+# tzdata>=2024.1

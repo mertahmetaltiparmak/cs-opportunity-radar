@@ -1,0 +1,16 @@
+{
+  "active_count": 63,
+  "verified_links_count": 63,
+  "saved_count": 0,
+  "applied_count": 0,
+  "hidden_count": 0,
+  "by_category": {
+    "competition": 23,
+    "hackathon": 22,
+    "bootcamp_training": 9,
+    "fellowship_workshop": 6,
+    "internship_program": 3
+  },
+  "today_istanbul": "2026-12-05",
+  "static_mode": true
+}
